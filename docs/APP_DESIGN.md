@@ -168,4 +168,4 @@ A snack tracker that measures your pace — not your streak.
 ## 詳細な調査記録
 
 企画の全経緯・競合調査・訂正の履歴は
-`~/dev/personal/product-lab/ideas/snack-pace/` にある（非公開）。
+`~/dev/work-knowledge/projects/product-lab/building/snacadence/` にある（非公開）。
